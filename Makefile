@@ -11,7 +11,7 @@ $(NAME): $(SRCS)
 	printf "Program compiled!\n"
 	$(COMPILE) $(CFLAGS) $(SRCS) -o $(NAME)
 
-clean:
+fclean:
 	printf "Program removed!\n"
 	rm -rf $(NAME)
 
