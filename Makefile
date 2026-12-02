@@ -1,5 +1,5 @@
 MAKEFLAGS	:= --silent
-NAME	:= rush02
+NAME	:= rush-02
 COMPILE	:= cc
 CFLAGS	:= -Wall -Wextra -Werror -g
 
