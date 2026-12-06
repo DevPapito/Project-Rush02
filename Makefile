@@ -7,7 +7,9 @@ SRC		:= src
 INCLUDE	:= include
 
 INCLUDES	:= -I$(INCLUDE)
-SRCS	:= $(SRC)/main.c
+SRCS	:= $(SRC)/main.c \
+		   $(SRC)/parser/utils.c \
+		   $(SRC)/parser/lexer.c
 
 all: $(NAME)
 
