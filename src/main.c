@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include "rush02.h"
 
 int main(void)
 {
